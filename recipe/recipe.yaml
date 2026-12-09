@@ -47,6 +47,7 @@ requirements:
     - cachetools >=6.0
     - marshmallow >=3
     - flask-limiter >3
+    - limits >=3.13
 tests:
   - python:
       imports:
